@@ -125,7 +125,7 @@ Cricbuzz-LiveStats
 
 ### 1️⃣ Clone the repository
 
-git clone https://github.com/yourusername/cricbuzz-livestats.git
+git clone https://github.com/Rishabh16102003/cricbuzz-livestats.git
 
 ---
 
